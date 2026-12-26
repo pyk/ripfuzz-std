@@ -6,24 +6,15 @@ Standard library for writing [ripfuzz][ripfuzz] harnesses.
 
 ## Installation
 
-Clone the repository into your project and add a remapping:
+Fetch a pinned release with `ripfuzz fetch`:
 
 ```bash
-git clone https://github.com/pyk/ripfuzz-std lib/ripfuzz-std
+ripfuzz fetch ripfuzz https://github.com/pyk/ripfuzz-std/archive/v1.4.0.tar.gz
 ```
 
-```text
-# remappings.txt
-ripfuzz/=lib/ripfuzz-std/src/
-```
-
-> [!NOTE]
->
-> A `ripfuzz fetch` command to install pinned releases is planned:
->
-> ```bash
-> ripfuzz fetch https://github.com/pyk/ripfuzz-std/archive/v2.0.0.tar.gz
-> ```
+This installs the library under `.ripfuzz/dependencies/ripfuzz`, records the
+pinned URL and hash in `ripfuzz.toml`, and maps `ripfuzz/` imports to the
+extracted `src/` directory.
 
 ## Usage
 
