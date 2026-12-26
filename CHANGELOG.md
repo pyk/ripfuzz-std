@@ -10,6 +10,14 @@ Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
 
 ### Added
 
+### Changed
+
+### Fixed
+
+## [1.4.0] - 2026-12-26
+
+### Added
+
 - `Invariant` struct with `id` and `description` fields.
 
 - `BrokenInvariantError` custom error on `InvariantTest`. A handler or
@@ -199,7 +207,8 @@ Initial public release
   import {Harness} from "ripfuzz/Harness.sol";
   ```
 
-[unreleased]: https://github.com/pyk/ripfuzz-std/compare/v1.3.0...HEAD
+[unreleased]: https://github.com/pyk/ripfuzz-std/compare/v1.4.0...HEAD
+[1.4.0]: https://github.com/pyk/ripfuzz-std/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/pyk/ripfuzz-std/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/pyk/ripfuzz-std/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/pyk/ripfuzz-std/compare/v1.0.0...v1.1.0
