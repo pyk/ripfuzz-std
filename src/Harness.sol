@@ -84,8 +84,10 @@ abstract contract Harness is Base {
     /// @dev Create a labeled actor from `name`, store its private key, and add
     ///      it to the pool.
     /// @param name Actor label used to derive the address and private key.
-    function addActor(string memory name) internal {
-        (address actor, uint256 privateKey) = createAddressAndKey(name);
+    /// @return actor The created actor address.
+    function addActor(string memory name) internal returns (address actor) {
+        uint256 privateKey;
+        (actor, privateKey) = createAddressAndKey(name);
         _actorPrivateKeys[actor] = privateKey;
         addActor(actor);
     }

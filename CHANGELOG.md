@@ -61,6 +61,8 @@ Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
 
 ### Changed
 
+- `addActor(string)` now returns the created actor address.
+
 - `ExampleScript` funds its labeled account with the `deal` helper instead of
   `rvm.deal`.
 
